@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class Attendance</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- SweetAlert -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR (copied from your index) -->
+<nav class="navbar">
+   <a href="index.html"><i class="fas fa-house"></i> Home</a>
+    <a href="about.html"><i class="fas fa-circle-info"></i> About</a>
+    <a href="projects.html"><i class="fa-solid fa-folder"></i> Projects</a>
+    <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+    <a href="ClassAttendance.html"><i class="fa-solid fa-address-card"></i> Attendance</a>
+</nav>
+
+<main class="container">
+
+  <div class="card">
+    <h1>Class Attendance</h1>
+
+    <form id="attendanceForm">
+      <input type="text" id="firstName" placeholder="First Name *">
+      <input type="text" id="middleInitial" placeholder="Middle Initial">
+      <input type="text" id="lastName" placeholder="Last Name *">
+      <input type="number" id="age" placeholder="Age *">
+      <input type="email" id="EmailCA" placeholder="Email *">
+
+      <button type="button" id="addStudent">
+        <i class="fa-solid fa-user-plus"></i> Add Student
+      </button>
+    </form>
+
+    <h2>Attendance List</h2>
+    <ol id="list"></ol>
+
+  </div>
+
+</main>
+
+<script src="ClassAttendance.js"></script>
+</body>
+</html>
+
